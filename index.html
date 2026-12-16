@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - FASTag QR Recharge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+    }
+    h1, h2 { color: #111; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for FASTag QR Recharge</h1>
+  <p><strong>Effective Date:</strong> [December 16, 2026]<br />
+  <strong>App Name:</strong> FASTag QR Recharge<br />
+  <strong>Package Name:</strong> com.shivpriya.fastagrecharge<br />
+  <strong>Developer / Publisher:</strong> ShivPriya<br />
+  <strong>Contact Email:</strong> rajputshivam031@gmail.com</p>
+
+  <h2>1. Overview</h2>
+  <p>FASTag QR Recharge ("the App") helps users store a FASTag UPI QR code image on their Android device, extract the underlying UPI payment link locally, and open an installed UPI app to start a FASTag recharge.</p>
+
+  <h2>2. Information Processed and Stored Locally</h2>
+  <p>The App does not operate a remote backend server to collect, upload, sell, or rent personal data. Data stays locally on your device:</p>
+  <ul>
+    <li><strong>Uploaded QR Code Image:</strong> When you pick an image to upload your FASTag QR code, a copy is saved in the App's local internal storage so it can be displayed for quick access.</li>
+    <li><strong>Decoded UPI Payment String &amp; Preferences:</strong> The App reads the QR code locally to extract its UPI payment URI (such as <code>upi://pay?...</code>) and saves that string and basic app state in local device storage (<code>SharedPreferences</code>).</li>
+  </ul>
+
+  <h2>3. Permissions and On-Device Processing</h2>
+  <p>The App uses the system image picker so you can select a QR image file, and decodes the QR code on your device using ML Kit barcode scanning (<code>com.google.mlkit:barcode-scanning</code>).</p>
+
+  <h2>4. UPI Payments and Third-Party Apps</h2>
+  <p>The App does not process payments, hold funds, or store UPI PINs, bank credentials, or transaction passwords. Tapping <strong>Recharge FASTag Now</strong> passes the stored <code>upi://</code> link via Android's intent mechanism (<code>Intent.ACTION_VIEW</code>) to a UPI app you select on your device (such as Google Pay, PhonePe, Paytm, or BHIM). Any action inside that UPI app is governed by that app's own privacy policy and terms.</p>
+
+  <h2>5. Data Sharing and Retention</h2>
+  <p>Your saved QR image and UPI string remain stored locally on your device unless you open them in another app or use device backup features. Data stays in local app storage until you replace it, clear app storage in Android settings, or uninstall the App.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>The App is intended for general/adult audiences managing vehicle FASTag recharges and is not directed to children under the age required by applicable law. Contact <a href="mailto:[your-email@example.com]">[your-email@example.com]</a> with any privacy questions.</p>
+
+  <h2>7. Changes to This Privacy Policy</h2>
+  <p>Updates to this Privacy Policy will be posted on this page with a revised Effective Date.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>Email: <a href="mailto:rajputshivam031@gmail.com">rajputshivam031@gmail.com</a></p>
+</body>
+</html>
